@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="form.js"></script>
+
+</head>
+
+<body>
+    <div class="container" style="max-width: 600px;">
+        <header>
+            <h1>Join the Event</h1>
+            <p style="color: var(--text-muted)">Secure your spot at the next big tech gathering.</p>
+        </header>
+
+        <form id="regForm">
+            <div class="form-group">
+                <label>Participant Name</label>
+                <input type="text" id="name" placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="example@tech.com">
+            </div>
+
+            <div class="form-group">
+                <label>Event Name</label>
+                <input type="text" id="event" readonly>
+            </div>
+
+            <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="tel" id="mobile" placeholder="10-digit number">
+            </div>
+
+            <div style="display: flex; gap: 15px;">
+                <button type="button" id="submitBtn" class="register">Submit Registration</button>
+                <button type="reset" id="resetBtn">Reset</button>
+            </div>
+            
+            <button type="button" onclick="window.history.back()" style="background: transparent; border: 1px solid var(--glass-border); margin-top: 15px;">Go Back</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+</body>
+
+</html>
